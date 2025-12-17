@@ -1,7 +1,7 @@
 "use client"
 
 import { useInView } from "react-intersection-observer"
-import { Users, BookOpen, LifeBuoy, Briefcase } from 'lucide-react'
+import { Users, BookOpen, LifeBuoy, Briefcase, Target } from "lucide-react"
 import Image from "next/image"
 import Link from "next/link"
 
@@ -24,6 +24,19 @@ const ServicesSection = () => {
         "Begleitung des gesamten Einstellungsprozesses",
       ],
       link: "/personalvermittlung",
+    },
+    {
+      icon: <Target className="h-8 w-8 md:h-10 md:w-10 text-accent" />,
+      title: "RPO – Recruitment Process Outsourcing",
+      description:
+        "Wir übernehmen Ihren kompletten Recruiting-Prozess – transparent, skalierbar und zum Festpreis in ganz Deutschland.",
+      features: [
+        "Komplette Übernahme Ihrer Recruiting-Funktion",
+        "Skalierbar und flexibel für Wachstumsphasen",
+        "Transparente Festpreise ohne versteckte Kosten",
+        "Modernste Recruiting-Technologien und Prozesse",
+      ],
+      link: "/rpo",
     },
     {
       icon: <BookOpen className="h-8 w-8 md:h-10 md:w-10 text-accent" />,

@@ -211,8 +211,15 @@ a[role="button"],
   @apply font-medium py-2 px-3 sm:py-2 sm:px-4 rounded-md transition-all duration-300;
 }
 
+/* Rewrote btn-primary without @apply to avoid CSS parsing issues */
 .btn-primary {
-  @apply bg-accent hover:bg-accent-light text-white;
+  background-color: #e67e22;
+  color: white;
+  transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #f39c12;
 }
 
 .btn-secondary {

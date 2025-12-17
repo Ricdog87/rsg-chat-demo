@@ -68,6 +68,21 @@ export class CharlotteChatSystem {
       }
     }
 
+    if (
+      input.includes("rpo") ||
+      input.includes("recruitment process outsourcing") ||
+      input.includes("outsourcing") ||
+      input.includes("kompletten prozess")
+    ) {
+      const rpoContent = relevantContent.find((c) => c.url === "/rpo")
+      sources.push("/rpo")
+
+      return {
+        text: `RPO (Recruitment Process Outsourcing) bedeutet, dass wir Ihren kompletten Recruiting-Prozess übernehmen. ${rpoContent ? "Von der Strategie über das Sourcing bis zur finalen Einstellung – alles aus einer Hand." : ""} Transparent zum Festpreis, skalierbar und perfekt für Wachstumsphasen. Wir installieren RPO in 4 Phasen: Analyse & Strategie, Setup & Integration, Go-Live und kontinuierliche Optimierung. Interessiert an einer RPO-Lösung für Ihr Unternehmen?`,
+        sources,
+      }
+    }
+
     if (input.includes("kontakt") || input.includes("termin") || input.includes("beratung")) {
       sources.push("/kontakt")
       return {

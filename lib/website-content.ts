@@ -34,6 +34,7 @@ export class WebsiteContentExtractor {
       const pages = [
         { url: "/", title: "Startseite" },
         { url: "/personalvermittlung", title: "Personalvermittlung" },
+        { url: "/rpo", title: "RPO" },
         { url: "/schulungen", title: "Schulungen" },
         { url: "/outplacement", title: "Outplacement" },
         { url: "/freelancer", title: "Freelancer" },
@@ -189,6 +190,10 @@ export class WebsiteContentExtractor {
       "training",
       "outplacement",
       "freelancer",
+      "rpo",
+      "recruitment process outsourcing",
+      "recruiting outsourcing",
+      "skalierbar",
     ]
 
     const foundKeywords: string[] = []
@@ -240,6 +245,40 @@ export class WebsiteContentExtractor {
             heading: "Unser Prozess",
             content: "4-Schritte: Bedarfsanalyse, Kandidatensuche, Vorauswahl, Vermittlung",
             type: "process",
+          },
+        ],
+      },
+      "/rpo": {
+        title: "RPO – Recruitment Process Outsourcing zum Festpreis",
+        description:
+          "Wir übernehmen Ihren kompletten Recruiting-Prozess – transparent, skalierbar und zum Festpreis in ganz Deutschland",
+        content:
+          "RPO (Recruitment Process Outsourcing) bedeutet, dass wir als Ihr externer Partner den gesamten Recruiting-Prozess oder Teile davon übernehmen. Von der Strategie über das Sourcing bis zur finalen Einstellung – alles aus einer Hand, deutschlandweit aus Wiesbaden. Unser 4-Phasen-Modell: Analyse & Strategie, Setup & Integration, Go-Live & Recruiting, Optimierung & Skalierung. RPO macht Sinn in Wachstumsphasen, bei Ressourcenmangel oder zur Kostenkontrolle. Transparente Festpreise ohne versteckte Kosten, skalierbar für Engineering, IT, Finance und Kaufmännisch in Berlin, Hamburg, München, Frankfurt, Köln & NRW.",
+        url,
+        lastUpdated: new Date(),
+        keywords: [
+          "rpo",
+          "recruitment process outsourcing",
+          "festpreis",
+          "recruiting outsourcing",
+          "deutschlandweit",
+          "skalierbar",
+        ],
+        sections: [
+          {
+            heading: "Was ist RPO?",
+            content: "Komplette Übernahme Ihrer Recruiting-Funktion – transparent, skalierbar und zum Festpreis",
+            type: "hero",
+          },
+          {
+            heading: "Unser 4-Phasen-Modell",
+            content: "Analyse & Strategie, Setup & Integration, Go-Live & Recruiting, Optimierung & Skalierung",
+            type: "process",
+          },
+          {
+            heading: "Wann macht RPO Sinn?",
+            content: "Wachstumsphase, Ressourcenmangel, Kostenkontrolle",
+            type: "service",
           },
         ],
       },

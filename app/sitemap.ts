@@ -7,6 +7,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const routes = [
     "",
     "/personalvermittlung",
+    "/rpo",
     "/schulungen",
     "/outplacement",
     "/freelancer",
@@ -14,7 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/datenschutz",
     "/agb",
     "/kontakt",
-    "/branchen", // Added Branchen page
+    "/branchen",
   ]
 
   return routes.map((route) => ({
