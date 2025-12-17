@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react"
 import Link from "next/link"
 import Image from "next/image"
-import { ArrowRight, ChevronDown } from 'lucide-react'
+import { ArrowRight, ChevronDown } from "lucide-react"
 
 const HeroSection = () => {
   const [isVisible, setIsVisible] = useState(false)
@@ -46,11 +46,11 @@ const HeroSection = () => {
           className={`max-w-3xl transition-all duration-1000 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}
         >
           <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold text-white leading-tight mb-3 md:mb-4">
-            Headhunting & Personalvermittlung zum Festpreis – Bundesweit
+            Headhunting, Personalvermittlung & Freelancing zum Festpreis – Bundesweit
           </h1>
           <p className="text-base sm:text-lg md:text-xl lg:text-2xl text-white/90 mb-4 md:mb-6 lg:mb-8">
-            Executive Search und Recruiting für Berlin, Hamburg, München, Frankfurt, Köln, Wiesbaden & NRW – transparent
-            zum Fixpreis von 9.999&nbsp;€ netto.
+            Executive Search, Recruiting und Freelancer-Vermittlung für Berlin, Hamburg, München, Frankfurt, Köln,
+            Wiesbaden & NRW – transparent zum Fixpreis von 9.999&nbsp;€ netto.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
             <Link
