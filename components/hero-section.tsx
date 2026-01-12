@@ -50,7 +50,7 @@ const HeroSection = () => {
           </h1>
           <p className="text-base sm:text-lg md:text-xl lg:text-2xl text-white/90 mb-4 md:mb-6 lg:mb-8">
             Executive Search, Recruiting und Freelancer-Vermittlung für Berlin, Hamburg, München, Frankfurt, Köln,
-            Wiesbaden & NRW – transparent zum Fixpreis von 9.999&nbsp;€ netto.
+            Wiesbaden & NRW – transparent zum Fixpreis von 12.000&nbsp;€ netto.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
             <Link

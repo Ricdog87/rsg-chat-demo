@@ -63,7 +63,7 @@ export class CharlotteChatSystem {
       sources.push("/personalvermittlung")
 
       return {
-        text: `Wir sind spezialisiert auf Personalvermittlung zum Festpreis von 9.999 € - deutschlandweit von Wiesbaden aus. Unsere Expertise liegt in Engineering, IT, Finance und Kaufmännisch. Wir arbeiten in Berlin, Hamburg, München, Frankfurt, Köln und NRW. ${personalContent ? "Erste qualifizierte Profile erhalten Sie bereits in 7-14 Tagen." : ""} Möchten Sie mehr über unseren transparenten Prozess erfahren?`,
+        text: `Wir sind spezialisiert auf Personalvermittlung zum Festpreis von 12.000 € - deutschlandweit von Wiesbaden aus. Unsere Expertise liegt in Engineering, IT, Finance und Kaufmännisch. Wir arbeiten in Berlin, Hamburg, München, Frankfurt, Köln und NRW. ${personalContent ? "Erste qualifizierte Profile erhalten Sie bereits in 7-14 Tagen." : ""} Möchten Sie mehr über unseren transparenten Prozess erfahren?`,
         sources,
       }
     }
@@ -162,7 +162,7 @@ export class CharlotteChatSystem {
     if (input.includes("kosten") || input.includes("preis") || input.includes("festpreis")) {
       sources.push("/personalvermittlung")
       return {
-        text: "Unser Personalvermittlungsservice kostet 9.999 € als Festpreis - ohne versteckte Kosten oder Erfolgsprovision. Das macht unsere Zusammenarbeit transparent und planbar. Sie zahlen nur einmal, unabhängig davon, wie lange die Suche dauert oder wie viele Kandidaten wir Ihnen präsentieren.",
+        text: "Unser Personalvermittlungsservice kostet 12.000 € als Festpreis - ohne versteckte Kosten oder Erfolgsprovision. Das macht unsere Zusammenarbeit transparent und planbar. Sie zahlen nur einmal, unabhängig davon, wie lange die Suche dauert oder wie viele Kandidaten wir Ihnen präsentieren.",
         sources,
       }
     }

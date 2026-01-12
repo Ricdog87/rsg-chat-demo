@@ -75,7 +75,7 @@ export default function VacancyCostCalculator() {
     const salary = Number(inputs.salary) || 0
     const recruitingPct = Number(inputs.recruitingCosts) || 0
     const recruitingCost = Math.round((salary * recruitingPct) / 100)
-    const fixedPrice = 9999
+    const fixedPrice = 12000
     const saving = Math.max(0, recruitingCost - fixedPrice)
     const savingPct = recruitingCost > 0 ? Math.round((saving / recruitingCost) * 100) : 0
 
@@ -232,7 +232,9 @@ export default function VacancyCostCalculator() {
                     </div>
                     <div className="bg-gray-50 p-3 sm:p-4 rounded-lg">
                       <p className="text-xs sm:text-sm text-gray-600 mb-1">Kosten mit Lacar Associate (Festpreis)</p>
-                      <p className="text-lg sm:text-xl font-bold text-accent">{formatCurrency(results.fixedPrice)}</p>
+                      <p className="text-lg sm:text-xl md:text-2xl font-bold text-accent">
+                        {formatCurrency(results.fixedPrice)}
+                      </p>
                       <p className="text-xs text-gray-500 mt-1">Unabhängig vom Gehalt</p>
                     </div>
                   </div>
@@ -248,7 +250,7 @@ export default function VacancyCostCalculator() {
                             Ihr Sparpotenzial – auch in Berlin, Hamburg, München & NRW
                           </h5>
                           <p className="mb-2 sm:mb-3 text-sm sm:text-base">
-                            Mit unserem Festpreis von <span className="font-bold">9.999 € netto</span> sparen Sie:
+                            Mit unserem Festpreis von <span className="font-bold">12.000 € netto</span> sparen Sie:
                           </p>
                           <p className="text-lg sm:text-xl md:text-2xl font-bold text-accent">
                             {results.saving > 0

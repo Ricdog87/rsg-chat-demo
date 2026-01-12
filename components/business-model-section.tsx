@@ -1,7 +1,7 @@
 "use client"
 
 import Link from "next/link"
-import { CheckCircle, Clock, Euro, ShieldCheck } from 'lucide-react'
+import { CheckCircle, Clock, Euro, ShieldCheck } from "lucide-react"
 import { useInView } from "react-intersection-observer"
 
 const BusinessModelSection = () => {
@@ -14,9 +14,7 @@ const BusinessModelSection = () => {
     <section id="model" className="section-padding bg-gray-50">
       <div className="container mx-auto container-padding">
         <div className="text-center mb-8 md:mb-12">
-          <h2 className="section-title">
-            Headhunting & Personalvermittlung zum Fixpreis – Deutschlandweit
-          </h2>
+          <h2 className="section-title">Headhunting & Personalvermittlung zum Fixpreis – Deutschlandweit</h2>
           <p className="text-base md:text-lg text-gray-600 max-w-4xl mx-auto">
             Transparentes Recruiting und Executive Search in Berlin, Hamburg, München, Frankfurt, Köln, Wiesbaden und
             ganz NRW. Unser Festpreis-Modell macht Headhunting in ganz Deutschland planbar und effizient – ohne
@@ -33,7 +31,7 @@ const BusinessModelSection = () => {
               <Euro className="h-6 w-6 sm:h-7 sm:w-7 md:h-8 md:w-8" />
             </div>
             <h3 className="text-base sm:text-lg md:text-xl font-bold text-center mb-2 sm:mb-3 md:mb-4">Projektpreis</h3>
-            <p className="text-2xl sm:text-3xl md:text-4xl font-bold text-center text-accent mb-1 sm:mb-2">9.999 €</p>
+            <p className="text-2xl sm:text-3xl md:text-4xl font-bold text-center text-accent mb-1 sm:mb-2">12.000 €</p>
             <p className="text-center text-gray-500 mb-3 sm:mb-4 text-sm">netto pro Projekt</p>
             <ul className="space-y-1.5 sm:space-y-2">
               <li className="flex items-start">
@@ -42,7 +40,9 @@ const BusinessModelSection = () => {
               </li>
               <li className="flex items-start">
                 <CheckCircle className="h-4 w-4 sm:h-5 sm:w-5 text-accent mr-1.5 sm:mr-2 mt-0.5 flex-shrink-0" />
-                <span className="text-xs sm:text-sm md:text-base">Personalvermittlung zum Fixpreis – ohne Provision</span>
+                <span className="text-xs sm:text-sm md:text-base">
+                  Personalvermittlung zum Fixpreis – ohne Provision
+                </span>
               </li>
               <li className="flex items-start">
                 <CheckCircle className="h-4 w-4 sm:h-5 sm:w-5 text-accent mr-1.5 sm:mr-2 mt-0.5 flex-shrink-0" />
@@ -67,7 +67,7 @@ const BusinessModelSection = () => {
               </div>
               <div>
                 <p className="font-semibold text-sm md:text-base">Restzahlung</p>
-                <p className="text-xl md:text-2xl font-bold text-primary">7.499 €</p>
+                <p className="text-xl md:text-2xl font-bold text-primary">9.500 €</p>
                 <p className="text-xs md:text-sm text-gray-500">bei erfolgreicher Besetzung</p>
               </div>
             </div>
@@ -105,7 +105,7 @@ const BusinessModelSection = () => {
         <div className="mt-6 sm:mt-8 md:mt-10 lg:mt-12 text-center">
           <Link
             href="/kontakt"
-            className="bg-accent hover:bg-accent-light text-white font-medium py-2.5 px-4 sm:py-3 sm:px-5 md:px-6 rounded-md transition-all duration-300 inline-flex items-center justify-center text-xs sm:text-sm md:text-base"
+            className="bg-accent hover:bg-[#f39c12] text-white font-medium py-2.5 px-4 sm:py-3 sm:px-5 md:px-6 rounded-md transition-all duration-300 inline-flex items-center justify-center text-xs sm:text-sm md:text-base"
           >
             Unverbindliches Beratungsgespräch vereinbaren
           </Link>
