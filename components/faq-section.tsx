@@ -14,7 +14,7 @@ export default function FAQSection() {
           </div>
           <div>
             <dt className="font-semibold text-primary">Was kostet eine Personalvermittlung?</dt>
-            <dd>9.999 € netto pro Projekt – garantiert ohne Erfolgsprovision oder versteckte Kosten.</dd>
+            <dd>12.000 € netto pro Projekt – garantiert ohne Erfolgsprovision oder versteckte Kosten.</dd>
           </div>
         </dl>
 
@@ -47,7 +47,7 @@ export default function FAQSection() {
                   name: "Was kostet eine Personalvermittlung?",
                   acceptedAnswer: {
                     "@type": "Answer",
-                    text: "9.999 € netto pro Projekt – garantiert ohne Erfolgsprovision oder versteckte Kosten.",
+                    text: "12.000 € netto pro Projekt – garantiert ohne Erfolgsprovision oder versteckte Kosten.",
                   },
                 },
               ],

@@ -231,14 +231,14 @@ export class WebsiteContentExtractor {
         title: "Headhunting & Recruiting zum Festpreis – Deutschlandweit",
         description: "Personalvermittlung & Executive Search für Unternehmen. Festpreis, transparent & schnell",
         content:
-          "Headhunting Deutschland – wir besetzen Fach- und Führungspositionen in Berlin, Hamburg, München, Frankfurt, Köln, Wiesbaden & NRW mit einem transparenten Fixpreis von 9.999 €. Transparente Kosten ohne Erfolgsprovision. Executive Search & Direktansprache bundesweit. Schnelle Ergebnisse: erste Profile in 7–14 Tagen. Unser 4-Schritte-Prozess: Bedarfsanalyse, Kandidatensuche, Vorauswahl, Vermittlung.",
+          "Headhunting Deutschland – wir besetzen Fach- und Führungspositionen in Berlin, Hamburg, München, Frankfurt, Köln, Wiesbaden & NRW mit einem transparenten Fixpreis von 12.000 €. Transparente Kosten ohne Erfolgsprovision. Executive Search & Direktansprache bundesweit. Schnelle Ergebnisse: erste Profile in 7–14 Tagen. Unser 4-Schritte-Prozess: Bedarfsanalyse, Kandidatensuche, Vorauswahl, Vermittlung.",
         url,
         lastUpdated: new Date(),
         keywords: ["headhunting", "personalvermittlung", "festpreis", "executive search", "deutschlandweit"],
         sections: [
           {
             heading: "Personalvermittlung zum Fixpreis",
-            content: "9.999 € Fixpreis, keine versteckten Kosten",
+            content: "12.000 € Fixpreis, keine versteckten Kosten",
             type: "hero",
           },
           {

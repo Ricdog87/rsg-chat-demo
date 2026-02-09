@@ -21,7 +21,7 @@ export default function PersonalvermittlungPage() {
               Headhunting & Personalvermittlung zum Festpreis – Bundesweit
             </h1>
             <p className="text-base sm:text-lg md:text-xl text-white/90 mb-6 md:mb-8">
-              Executive Search in Berlin, Hamburg, München, Frankfurt, Köln, Wiesbaden & NRW – 9.999 € Fixpreis, keine
+              Executive Search in Berlin, Hamburg, München, Frankfurt, Köln, Wiesbaden & NRW – 12.000 € Fixpreis, keine
               versteckten Kosten.
             </p>
             <Link
