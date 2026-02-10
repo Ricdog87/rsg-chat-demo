@@ -102,7 +102,7 @@ export default function AGBPage() {
 
           <section>
             <h2 className="text-xl font-semibold mb-4">§ 7 Vergütung & Fälligkeit</h2>
-            <p className="mb-4">Das Vermittlungshonorar beträgt pauschal 9.999 € netto pro Vakanz.</p>
+            <p className="mb-4">Das Vermittlungshonorar beträgt pauschal 12.000 € netto pro Vakanz.</p>
             <p className="mb-4">Die Vergütung wird in zwei Stufen fällig:</p>
             <ul className="list-disc pl-6 mb-4 space-y-2">
               <li>Anzahlung in Höhe von 2.500 € netto bei Vertragsunterzeichnung</li>

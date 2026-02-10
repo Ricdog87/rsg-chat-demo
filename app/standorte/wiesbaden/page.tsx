@@ -3,7 +3,7 @@ import Link from "next/link"
 export const metadata = {
   title: "Headhunter Wiesbaden – Recruiting zum Festpreis | Lacar Associate",
   description:
-    "Headhunting & Recruiting aus Wiesbaden – deutschlandweit für Engineering, IT, Finance & Kaufmännisch. Fixpreis 9.999 € netto.",
+    "Headhunting & Recruiting aus Wiesbaden – deutschlandweit für Engineering, IT, Finance & Kaufmännisch. Fixpreis 12.000 € netto.",
   alternates: { canonical: "https://lacar-associate.de/standorte/wiesbaden" },
   openGraph: {
     title: "Headhunter Wiesbaden – Recruiting zum Festpreis | Lacar Associate",
@@ -92,7 +92,7 @@ export default function WiesbadenPage() {
             Headhunter in Wiesbaden – bundesweit aktiv
           </h1>
           <p className="text-white/90 text-base md:text-lg max-w-3xl">
-            Recruiting & Executive Search aus Wiesbaden – für Engineering, IT, Finance & Kaufmännisch. Fixpreis 9.999 €
+            Recruiting & Executive Search aus Wiesbaden – für Engineering, IT, Finance & Kaufmännisch. Fixpreis 12.000 €
             netto.
           </p>
           <div className="mt-6">
